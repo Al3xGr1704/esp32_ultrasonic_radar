@@ -7,7 +7,7 @@ A real-time ultrasonic radar built with an **ESP32 DevKit V1**, an **HC-SR04** u
 
 | Hardware Setup | Radar Web Interface |
 | :---: | :---: |
-| ![Hardware Setup](images/hardware-setup.jpg) | ![Web Interface](images/radar-ui.png) |
+| ![Hardware Setup](images/hardware-setup.jpg) | ![Web Interface](images/radar_ui.png) |
 
 ## Features
 - **Live 180° sweep** displayed on a dark-green HTML5 Canvas radar with fading red target trails.
