@@ -23,8 +23,8 @@ A real-time ultrasonic radar built with an **ESP32 DevKit V1**, an **HC-SR04** u
 - **SG90** (or MG90S) micro servomotor
 - **3 × 1 kΩ resistors** (for the ECHO voltage divider)
 - Breadboard and jumper wires
-- **USB-A to USB-C data cable** (recommended over USB-C to USB-C; see Troubleshooting below)
-
+- USB-C to USB-C data cable
+  
 ## Wiring Guide
 
 | Component | Pin | ESP32 / Breadboard Connection |
